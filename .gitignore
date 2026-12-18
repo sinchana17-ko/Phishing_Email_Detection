@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dataset/*.csv
+model/*.joblib
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/

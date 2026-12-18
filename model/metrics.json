@@ -1,0 +1,28 @@
+{
+  "dataset_file": "phishing_emails.csv",
+  "total_samples": 39154,
+  "train_samples": 31323,
+  "test_samples": 7831,
+  "class_distribution": {
+    "legitimate_0": 17312,
+    "phishing_1": 21842
+  },
+  "accuracy": 0.9959136764142511,
+  "precision": 0.9963378347447929,
+  "recall": 0.9963378347447929,
+  "f1_score": 0.9963378347447929,
+  "labels": [
+    "Legitimate",
+    "Phishing"
+  ],
+  "confusion_matrix": [
+    [
+      3446,
+      16
+    ],
+    [
+      16,
+      4353
+    ]
+  ]
+}
